@@ -657,6 +657,37 @@ export const ToolCapture = (props: IconProps) => (
   </svg>
 );
 
+/** pixOS: «Agregar al reporte» — hoja del informe con una imagen y un «+», en el trazo de 28 px de la barra. */
+export const ToolAddToReport = (props: IconProps) => (
+  <svg
+    width="28px"
+    height="28px"
+    viewBox="0 0 28 28"
+    version="1.1"
+    xmlns="http://www.w3.org/2000/svg"
+    {...props}
+  >
+    <g
+      id="tool-add-to-report"
+      fill="none"
+      fillRule="evenodd"
+      stroke="currentColor"
+      strokeWidth="1.5"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+    >
+      <path d="M15.5,23.5 L7,23.5 C5.8954305,23.5 5,22.6045695 5,21.5 L5,5.5 C5,4.3954305 5.8954305,3.5 7,3.5 L16,3.5 L21,8.5 L21,14" />
+      <path d="M16,3.5 L16,7.5 C16,8.05228475 16.4477153,8.5 17,8.5 L21,8.5" />
+      <rect x="8.5" y="9" width="7" height="5.5" rx="1" />
+      <path d="M8.5,13.5 L10.75,11.25 L12.5,13 L13.5,12 L15.5,14" />
+      <path d="M8.5,17.5 L14,17.5" />
+      <path d="M8.5,20.5 L12,20.5" />
+      <path d="M21,17 L21,25" />
+      <path d="M17,21 L25,21" />
+    </g>
+  </svg>
+);
+
 export const ToolCine = (props: IconProps) => (
   <svg
     width="28px"
