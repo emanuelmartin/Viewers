@@ -347,6 +347,12 @@
 .px-mobile-tools::-webkit-scrollbar {
   display: none;
 }
+/* Desde 640 px la barra va arriba (ViewerHeader): sin esto, display:flex le gana a sm:hidden y salen las dos */
+@media (min-width: 640px) {
+  .px-mobile-tools {
+    display: none;
+  }
+}
 @media (max-width: 1023px) {
   .px-tool-group-label {
     display: none;
