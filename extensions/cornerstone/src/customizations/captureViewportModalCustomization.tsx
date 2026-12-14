@@ -17,7 +17,7 @@ interface ViewportDownloadFormNewProps {
   onDisableViewport: () => void;
   onDownload: (filename: string, fileType: string) => void;
   onCopyToClipboard: () => void;
-  warningState: { enabled: boolean; value: string };
+  warningState: { enabled: boolean; value: string; checkedByDefault?: boolean };
 }
 
 function ViewportDownloadFormNew({
@@ -36,7 +36,7 @@ function ViewportDownloadFormNew({
   onCopyToClipboard,
 }: ViewportDownloadFormNewProps) {
   const [viewportElement, setViewportElement] = useState<HTMLElement | null>(null);
-  const [showWarningMessage, setShowWarningMessage] = useState(true);
+  const [showWarningMessage, setShowWarningMessage] = useState(warningState.checkedByDefault ?? true);
   const [filename, setFilename] = useState(DEFAULT_FILENAME);
   const [fileType, setFileType] = useState('jpg');
   const { t } = useTranslation('CaptureViewportModal');

@@ -109,6 +109,7 @@ const CornerstoneViewportDownloadForm = ({
   const warningState = customizationService.getCustomization('viewportDownload.warningMessage') as {
     enabled: boolean;
     value: string;
+    checkedByDefault?: boolean;
   };
 
   const refViewportEnabledElementOHIF = OHIFgetEnabledElement(activeViewportIdProp);
