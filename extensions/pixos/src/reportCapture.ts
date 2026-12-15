@@ -53,7 +53,9 @@ async function composeViewport(viewport): Promise<string> {
 function sliceText(viewport): string {
   const index = viewport.getCurrentImageIdIndex?.() ?? viewport.getSliceIndex?.();
   const total = viewport.getImageIds?.()?.length ?? viewport.getNumberOfSlices?.();
-  return index != null && total > 1 ? `imagen ${index + 1}/${total}` : '';
+  // «cuadro» (no «imagen») para que sea claro que es el fotograma de origen en la serie, no la numeración del informe:
+  // dos capturas del mismo cuadro no deben leerse ambas como «imagen 1/2».
+  return index != null && total > 1 ? `cuadro ${index + 1}/${total}` : '';
 }
 
 type ReportImageResult = {
